@@ -1,1 +1,1 @@
-l'étude: Analyse d’Image et statistiques pour finaliser l'Étude des M&M's
+L'étude: Analyse d’Image et statistiques pour finaliser l'Étude des M&M's
